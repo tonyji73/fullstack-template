@@ -68,7 +68,7 @@ export function updateItem(req: Request, res: Response): void {
   db.prepare("UPDATE items SET title=?, description=?, updated_at=datetime('now') WHERE id=?")
     .run(title ?? item.title, description ?? item.description, req.params.id);
 
-  res.json({ message: 'Updated' });
+  res.json({ message: 'Updated!' });
 }
 
 export function deleteItem(req: Request, res: Response): void {

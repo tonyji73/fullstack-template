@@ -1,0 +1,9 @@
+node_modules/
+frontend/.next/
+frontend/node_modules/
+backend/dist/
+backend/node_modules/
+backend/database/*.db
+backend/.env
+frontend/.env.local
+.claude/
